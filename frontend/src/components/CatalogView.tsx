@@ -24,7 +24,7 @@ export function CatalogView({ componentes, onCrear, onEditar, onEliminar }: Prop
       <div className="view-header">
         <div>
           <h1 className="view-title">Catalogo</h1>
-          <p className="view-desc">Componentes disponibles para armar pedidos. Vive en memoria de esta pestana.</p>
+          <p className="view-desc">Componentes disponibles para armar pedidos. Se guarda en este navegador.</p>
         </div>
         <button className="btn btn-primary" onClick={onCrear}>
           <IconPlus /> Agregar componente

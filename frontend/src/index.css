@@ -907,3 +907,25 @@ input, select {
   overflow: hidden;
   clip: rect(0 0 0 0);
 }
+
+@media (max-width: 560px) {
+  .topbar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 560px) {
+  .nav-tabs {
+    margin-left: 0;
+  }
+
+  .topbar-spacer {
+    display: none;
+  }
+
+  .status-strip {
+    flex-wrap: wrap;
+    gap: 4px 14px;
+  }
+}
